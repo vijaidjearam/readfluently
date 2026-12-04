@@ -13,7 +13,7 @@ class ReadingSpeechEngine {
         // Replace the production wss:// URL below with your Render or Hugging Face Spaces URL
         this.WS_URL = isLocal
             ? 'ws://localhost:8765'
-            : (window.READFLUENTLY_WS_URL || 'wss://YOUR-BACKEND-URL.onrender.com');
+            : (window.READFLUENTLY_WS_URL || 'https://readfluently-ws.onrender.com');
         this.LOOKAHEAD = 3;          // how many words ahead we accept (skipped words)
         this.MAX_GAP_MS = 1500;      // pauses longer than this are not counted in WPM
         this.FINISH_DELAY_MS = 250;
